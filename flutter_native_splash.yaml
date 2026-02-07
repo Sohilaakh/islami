@@ -1,0 +1,15 @@
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/islami_splash_logo.png
+  branding: assets/images/branding.png
+  color_dark: "#141A2E"
+  image_dark: assets/images/islami_splash_logo_dark.png
+  branding_dark: assets/images/branding_dark.png
+
+  android_12:
+    image: assets/images/islami_splash_logo.png
+    icon_background_color: "#ffffff"
+    image_dark: assets/images/islami_splash_logo_dark.png
+    icon_background_color_dark: "#141A2E"
+    branding: assets/images/branding.png
+    branding_dark: assets/images/branding_dark.png
